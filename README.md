@@ -2,7 +2,9 @@
 
 > 小米 HyperOS / MIUI 更换第三方桌面后，强制锁定系统为全面屏手势导航。
 
-基于 HyperOSGesture v3.1 修改的精简版 LSPosed 模块：**只保留"锁定全面屏手势"这一个功能**，移除了原模块自带的整套手势控制（手势接管、手势执行等），避免与其他手势类应用冲突。
+基于 [@N01-r0](https://github.com/N01-r0) 的 HyperOSGesture v3.1 修改的精简版 LSPosed 模块：**只保留"锁定全面屏手势"这一个功能**，移除了原模块自带的整套手势控制（手势接管、手势执行等），避免与其他手势类应用冲突。感谢原作者的工作。
+
+> 本模块**不附带任何手势功能**，只负责锁定导航方式。如需手势控制，推荐搭配 [Gulugulu](https://github.com/aaronzzx/gulugulu/releases)（第三方手势软件）使用。
 
 ## 背景
 
@@ -25,7 +27,7 @@
 
 ## 免责声明
 
-- 本项目为第三方修改版，与原模块作者无关，仅供学习交流。
+- 本项目为第三方修改版，原模块著作权归原作者 [@N01-r0](https://github.com/N01-r0) 所有，仅供学习交流。
 - 修改方式：对原 APK 反编译后，以二进制指令补丁移除手势控制相关代码，保留导航锁定逻辑，随后重打包并重新签名。
 - 请自行承担使用风险。
 
@@ -35,7 +37,9 @@
 
 Force full-screen gesture navigation on HyperOS / MIUI when using third-party launchers.
 
-A lock-only build of the HyperOSGesture (v3.1) LSPosed module: the entire built-in gesture-control feature set (gesture takeover & execution) has been removed via binary instruction patching, keeping only the navigation-lock logic — so it won't conflict with your other gesture apps.
+A lock-only build of [HyperOSGesture v3.1](https://github.com/N01-r0) by @N01-r0 (all credits to the original author). The entire built-in gesture-control feature set (gesture takeover & execution) has been removed via binary instruction patching, keeping only the navigation-lock logic — so it won't conflict with your other gesture apps.
+
+> This module ships **no gesture features** — it only locks the navigation mode. For gesture control, [Gulugulu](https://github.com/aaronzzx/gulugulu/releases) is a good companion app.
 
 ## Usage
 
