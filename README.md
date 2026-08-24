@@ -1,0 +1,53 @@
+# HyperNavLock
+
+> 小米 HyperOS / MIUI 更换第三方桌面后，强制锁定系统为全面屏手势导航。
+
+基于 HyperOSGesture v3.1 修改的精简版 LSPosed 模块：**只保留"锁定全面屏手势"这一个功能**，移除了原模块自带的整套手势控制（手势接管、手势执行等），避免与其他手势类应用冲突。
+
+## 背景
+
+小米 HyperOS / MIUI 在检测到默认桌面不是系统桌面（com.miui.home）时，会强制把导航方式降级为三大键导航。本模块通过 Hook 拦截该检测，使更换第三方桌面（如 Nova、Niagara 等）后依然保持全面屏手势。
+
+## 用法
+
+1. 卸载原版模块（如有），安装 `gesture.apk`
+2. 打开 LSPosed → 模块 → 启用本模块
+3. 勾选作用域：**小米桌面（com.miui.home）** 和 **设置（com.android.settings）**
+4. 重启手机
+
+> 由于重打包后签名与原版不一致，无法覆盖安装，必须先卸载原版；卸载会清除 LSPosed 中的启用状态和作用域记录，所以装完后需要重新勾选并重启。
+
+## 兼容性
+
+- 基于原模块 v3.1 修改，**不保证支持所有 HyperOS / MIUI 版本**。
+- 已知适配范围以原版 HyperOSGesture 3.1 为准，新版本系统可能失效。
+- 如遇无效，可尝试还原系统桌面验证是否为系统版本不兼容。
+
+## 免责声明
+
+- 本项目为第三方修改版，与原模块作者无关，仅供学习交流。
+- 修改方式：对原 APK 反编译后，以二进制指令补丁移除手势控制相关代码，保留导航锁定逻辑，随后重打包并重新签名。
+- 请自行承担使用风险。
+
+---
+
+# HyperNavLock (English)
+
+Force full-screen gesture navigation on HyperOS / MIUI when using third-party launchers.
+
+A lock-only build of the HyperOSGesture (v3.1) LSPosed module: the entire built-in gesture-control feature set (gesture takeover & execution) has been removed via binary instruction patching, keeping only the navigation-lock logic — so it won't conflict with your other gesture apps.
+
+## Usage
+
+1. Uninstall the original module (if installed), then install `gesture.apk`
+2. Enable the module in LSPosed
+3. Set scope to **MIUI Home (com.miui.home)** and **Settings (com.android.settings)**
+4. Reboot
+
+## Compatibility
+
+Modified from v3.1. **NOT guaranteed to work on all HyperOS / MIUI versions.** Newer system versions may not be supported.
+
+## Disclaimer
+
+Unofficial modified build, for educational purposes only. Use at your own risk.
