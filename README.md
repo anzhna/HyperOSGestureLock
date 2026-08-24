@@ -10,6 +10,10 @@
 
 小米 HyperOS / MIUI 在检测到默认桌面不是系统桌面（com.miui.home）时，会强制把导航方式降级为三大键导航。本模块通过 Hook 拦截该检测，使更换第三方桌面（如 Nova、Niagara 等）后依然保持全面屏手势。
 
+## 下载
+
+- 直接下载 APK：[gesture.apk](gesture.apk)（点击仓库首页文件列表中的 `gesture.apk`，进入后点右侧 **Download raw file** 按钮）
+
 ## 用法
 
 1. 卸载原版模块（如有），安装 `gesture.apk`
@@ -40,6 +44,10 @@ Force full-screen gesture navigation on HyperOS / MIUI when using third-party la
 A lock-only build of [HyperOSGesture v3.1](https://github.com/N01-r0) by @N01-r0 (all credits to the original author). The entire built-in gesture-control feature set (gesture takeover & execution) has been removed via binary instruction patching, keeping only the navigation-lock logic — so it won't conflict with your other gesture apps.
 
 > This module ships **no gesture features** — it only locks the navigation mode. For gesture control, [Gulugulu](https://github.com/aaronzzx/gulugulu/releases) is a good companion app.
+
+## Download
+
+- Direct APK download: [gesture.apk](gesture.apk) (open `gesture.apk` in the repo file list, then click the **Download raw file** button on the right)
 
 ## Usage
 
