@@ -1,4 +1,4 @@
-# HyperNavLock
+# HyperOSGestureLock
 
 > 小米 HyperOS / MIUI 更换第三方桌面后，强制锁定系统为全面屏手势导航。
 
@@ -25,8 +25,8 @@
 
 ## 兼容性
 
-- 基于原模块 v3.1 修改，**不保证支持所有 HyperOS / MIUI 版本**。
-- 已知适配范围以原版 HyperOSGesture 3.1 为准，新版本系统可能失效。
+- 适配 **HyperOS 3**（测试环境），其他版本不保证可用。
+- 基于原模块 HyperOSGesture v3.1 修改，MIUI 及其他 HyperOS 版本可能失效。
 - 如遇无效，可尝试还原系统桌面验证是否为系统版本不兼容。
 
 ## 免责声明
@@ -37,7 +37,7 @@
 
 ---
 
-# HyperNavLock (English)
+# HyperOSGestureLock (English)
 
 Force full-screen gesture navigation on HyperOS / MIUI when using third-party launchers.
 
@@ -58,7 +58,8 @@ A lock-only build of [HyperOSGesture v3.1](https://github.com/N01-r0) by @N01-r0
 
 ## Compatibility
 
-Modified from v3.1. **NOT guaranteed to work on all HyperOS / MIUI versions.** Newer system versions may not be supported.
+- Targeted at **HyperOS 3** (tested environment). Other versions are NOT guaranteed.
+- Modified from HyperOSGesture v3.1; MIUI and other HyperOS versions may not work.
 
 ## Disclaimer
 
