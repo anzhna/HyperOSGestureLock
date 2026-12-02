@@ -31,6 +31,8 @@
 3. 勾选作用域：**小米桌面（com.miui.home）** 和 **设置（com.android.settings）**
 4. 重启手机
 
+> 若之前装过同名的其他版本模块，因签名不同无法覆盖安装，请先卸载再安装；卸载会清除 LSPosed 的启用状态和作用域，装完需重新勾选。
+
 ### HyperOS 4（KernelSU / Magisk）
 
 1. 在 KernelSU 或 Magisk 中安装 `HyperOS-NoNavBar-v1.0.zip`（**不要解压**，直接选择这个 zip 安装）
@@ -90,6 +92,8 @@ When the default launcher is not the system launcher (com.miui.home), MIUI / Hyp
 2. Enable the module in LSPosed
 3. Set scope to **MIUI Home (com.miui.home)** and **Settings (com.android.settings)**
 4. Reboot
+
+> If another build of the same module is already installed, uninstall it first — the signature differs, so it cannot be installed over. Uninstalling also clears the LSPosed enable state and scope.
 
 ### HyperOS 4 (KernelSU / Magisk)
 
